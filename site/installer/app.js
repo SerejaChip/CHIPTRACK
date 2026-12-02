@@ -1,6 +1,6 @@
-import {t,setMessage} from '../i18n.js';
-import {SelectedUpdater} from './transport.js';
-import {RELEASE,verifyPackage,checkIdentity} from './release.js';
+import {t,setMessage} from '../i18n.js?v=20261202grid1';
+import {SelectedUpdater} from './transport.js?v=20261202grid1';
+import {RELEASE,verifyPackage,checkIdentity} from './release.js?v=20261202grid1';
 const $=s=>document.querySelector(s);let access,updater,packageData,selected='',identity=null,busy=false;
 const status=(s,values)=>setMessage($('#status'),s,values);
 function log(s){$('#log').textContent+=String(s)+'\n';}
