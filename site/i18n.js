@@ -84,6 +84,7 @@ document.addEventListener('click', event => {
   if (url.origin === siteRoot.origin && url.pathname.startsWith(siteRoot.pathname)
       && (/\/$/.test(url.pathname) || /\.html$/.test(url.pathname))) {
     url.searchParams.set('lang', language);
+    if (new URL(location.href).searchParams.get('view') === 'hub') url.searchParams.set('view', 'hub');
     link.href = url.href;
   }
 });
