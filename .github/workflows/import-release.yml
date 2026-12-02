@@ -19,7 +19,7 @@ jobs:
           archive = Path('CHIPTRACK-1.0-source.zip')
           expected = 'c2d6e419cc166bdfe703ea4bf468e4e15e5f27aff0ef58ebbb433d45f4efab7d'
           assert hashlib.sha256(archive.read_bytes()).hexdigest() == expected
-          assert not Path('app/chip/battery.h').exists(), 'Release has already been imported'
+          imported = Path('app/chip/battery.h').exists()
           with zipfile.ZipFile(archive) as source:
               for item in source.infolist():
                   path = PurePosixPath(item.filename)
@@ -30,7 +30,12 @@ jobs:
                       continue
                   target = Path(str(relative))
                   target.parent.mkdir(parents=True, exist_ok=True)
-                  target.write_bytes(source.read(item))
+                  data = source.read(item)
+                  if imported:
+                      assert target.read_bytes() == data, str(target) + ' has changed since import'
+                  else:
+                      target.write_bytes(data)
+                  target.chmod(0o755 if (item.external_attr >> 16) & 0o111 else 0o644)
           downloads = Path('site/downloads')
           shutil.copyfile(archive, downloads / archive.name)
           names = ['CHIPTRACK-1.0-source.zip', 'CHIPTRACK-1.0.fwsc', 'CHIPTRACK-Guide-EN.pdf', 'CHIPTRACK-Guide-RU.pdf']
@@ -41,5 +46,6 @@ jobs:
           git config user.name 'Serëja'
           git config user.email '363763787+SerejaChip@users.noreply.github.com'
           git add .
-          git commit -m 'Publish CHIPTRACK 1.0 source, browser instrument and guides'
+          git diff --cached --quiet && exit 0
+          git commit -m 'Preserve reviewed source files and executable scripts'
           git push origin main
