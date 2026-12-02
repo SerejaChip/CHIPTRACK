@@ -1,6 +1,7 @@
 import fs from 'node:fs';
-const rev=process.env.CT_PUBLIC?'r46':'r45';import assert from 'node:assert/strict';
-const module=await WebAssembly.compile(fs.readFileSync(`publish/chiptrack-${rev}/site/play/chiptrack.wasm`));assert.equal(WebAssembly.Module.imports(module).length,0);
+const rev=process.env.CT_PUBLIC?'r100':'r45';import assert from 'node:assert/strict';
+fs.mkdirSync(`build/publishing/${rev}/screens`,{recursive:true});
+const module=await WebAssembly.compile(fs.readFileSync('site/play/chiptrack.wasm'));assert.equal(WebAssembly.Module.imports(module).length,0);
 const {exports:e}=await WebAssembly.instantiate(module,{});e._initialize();e.web_init(0);
 function blocks(n){let energy=0;for(let i=0;i<n;i++){const p=e.web_render();for(const v of new Float32Array(e.memory.buffer,p,256)){assert(Number.isFinite(v)&&Math.abs(v)<=1);energy+=v*v;}}return energy;}
 function input(k,i,v){e.web_control(k,i,v);blocks(4);}
