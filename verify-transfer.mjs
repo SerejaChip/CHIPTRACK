@@ -80,7 +80,7 @@ class Dev {
 
 
 const {SelectedUpdater}=await import('./site/installer/transport.js');
-const PRODUCT='FM-1_731000100';
+const PRODUCT='FM-1_21000100';
 const a=port('CHIPTRACK'),l=port('FM-1 Update'),c=port('CHIPTRACK Restart');
 new Dev(a,'FM-1_731000046',[[l,'ota-'+PRODUCT],[c,PRODUCT]]);
 const updater=new SelectedUpdater(midi([a,l,c]),()=>a.input.name);updater.pause=0;

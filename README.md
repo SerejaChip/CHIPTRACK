@@ -38,7 +38,7 @@ The browser receives MIDI only; device and browser projects remain separate.
 
 For browser installation, use desktop Chrome or Edge and follow the installer.
 For M-Flasher, use `site/downloads/CHIPTRACK-1.0.fwsc` and its normal firmware
-installation procedure. Firmware identity: `FM-1_731000100`.
+installation procedure. Firmware identity: `FM-1_21000100`.
 
 ## Build
 
@@ -76,8 +76,8 @@ all controls, generic controllers and the actual production WebAssembly engine.
 
 This exact 1.0 package was installed on an FM-1 and verified by full flash
 readback. Project data, bootloader and calibration were preserved; normal boot
-and USB MIDI replies were checked. Visual battery accuracy still requires
-on-device testing. Grid-entry regression tests cover K1/K2/K3, both directions,
+and USB MIDI replies with the new identity were checked. Visual battery accuracy
+still requires on-device testing. Grid-entry regression tests cover K1/K2/K3, both directions,
 SONG/CHAIN references, GLO and command entry with address/undefined sanitizers.
 
 See `RELEASE-NOTES.md`, `qa/release-1.0.json`, `ports/fm1-base/USB-MIDI.md`,
