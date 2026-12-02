@@ -14,7 +14,7 @@
 #define FELUCCA_USB_PID 0x0002
 #undef FELUCCA_ID
 #ifdef CT_PUBLIC_ASSETS
-#define FELUCCA_ID "ota-FM-1_731000100"
+#define FELUCCA_ID "ota-FM-1_21000100"
 #elif defined(CT_FELUCCA)
 #define FELUCCA_ID "ota-FM-1_731000045"
 #else
