@@ -481,6 +481,11 @@ CT_AUDIO uint32_t ct_tracker_input(CtState *s,const CtInput *in,uint32_t pressed
         ct_grid_limits(s,&area,*col,&lo,&hi,&blank);
         unsigned cmd=s->page==CT_PHRASE_PAGE&&*col==2;
         unsigned empty=value==CT_EMPTY||(cmd&&value==0);
+        /* First turn repeats the last note/reference without applying its delta.
+         * Later turns edit the inserted value with the normal knob mapping. */
+        unsigned repeat=empty&&change&&(s->page==CT_SONG_PAGE||
+            ((s->page==CT_CHAIN_PAGE||s->page==CT_PHRASE_PAGE)&&!*col))&&
+            (s->last_valid[bank]&(1U<<*col))&&s->last_cell[bank][*col]>=lo&&s->last_cell[bank][*col]<=hi;
         unsigned twice=tap&&clone_reference&&s->tap_valid&&s->tap_page==s->page&&
             s->tap_object==area.object&&s->tap_bundle==area.bundle&&s->tap_row==*row&&s->tap_col==*col&&
             (uint32_t)(s->clock_frames-s->tap_clock)<=13230U;
@@ -493,7 +498,7 @@ CT_AUDIO uint32_t ct_tracker_input(CtState *s,const CtInput *in,uint32_t pressed
             s->tap_valid=0;unsigned allocated_reference=0;
             if(empty){
                 if(cmd)value=s->last_command?s->last_command:'V';
-                else if(tap&&(s->last_valid[bank]&(1U<<*col)))value=s->last_cell[bank][*col];
+                else if((tap||repeat)&&(s->last_valid[bank]&(1U<<*col)))value=s->last_cell[bank][*col];
                 else if(reference){value=(int)ct_free_block(&s->project,s->page==CT_CHAIN_PAGE);allocated_reference=1;}
                 else value=s->page==CT_PHRASE_PAGE&&!*col?60:0;
                 if(value==CT_EMPTY){s->notice=16;return pressed&(1U<<CT_GLO);}
@@ -512,13 +517,13 @@ CT_AUDIO uint32_t ct_tracker_input(CtState *s,const CtInput *in,uint32_t pressed
                 else s->edit_byte=(uint8_t)(((high<<4)|low));
                 if(s->edit_command=='W'&&ct_grid_pulse(s,&area,*row))s->edit_byte&=3;
                 if(s->edit_command)s->last_command=s->edit_command;
-            }else if(change&&s->page==CT_PHRASE_PAGE&&!*col){
+            }else if(change&&!repeat&&s->page==CT_PHRASE_PAGE&&!*col){
                 int note=ct_grid_bound((value<0?60:value)+in->encoders[2],0,127);
                 int pitch=((note%12+in->encoders[3])%12+12)%12;
                 int octave=ct_grid_bound(note/12+in->encoders[4],0,10);
                 s->edit_value=(int16_t)ct_grid_bound(octave*12+pitch,0,127);
             }else if(change&&s->page==CT_CHAIN_PAGE&&*col){unsigned byte=(uint8_t)value;byte=((((byte>>4)+in->encoders[3])&15)<<4)|(((byte&15)+in->encoders[4])&15);s->edit_value=(int16_t)ct_grid_bound((int8_t)byte+in->encoders[0],lo,hi);}
-            else if(change)s->edit_value=(int16_t)ct_grid_bound(value+value_delta,lo,hi);
+            else if(change&&!repeat)s->edit_value=(int16_t)ct_grid_bound(value+value_delta,lo,hi);
             unsigned differs=cmd?(s->edit_command!=ct_grid_get(s,&area,*row,2)||s->edit_byte!=((ct_grid_get(s,&area,*row,3)<<4)|ct_grid_get(s,&area,*row,4))):
                 s->edit_value!=ct_grid_get(s,&area,*row,*col);
             if(differs){s->selection=0;ct_grid_commit(s,&area,*row,*col);}
