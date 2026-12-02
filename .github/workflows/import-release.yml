@@ -1,0 +1,45 @@
+name: Import reviewed CHIPTRACK 1.0 bundle
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-release.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify and expand release source
+        shell: python
+        run: |
+          from pathlib import Path, PurePosixPath
+          import hashlib, shutil, zipfile
+          archive = Path('CHIPTRACK-1.0-source.zip')
+          expected = 'c2d6e419cc166bdfe703ea4bf468e4e15e5f27aff0ef58ebbb433d45f4efab7d'
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == expected
+          assert not Path('app/chip/battery.h').exists(), 'Release has already been imported'
+          with zipfile.ZipFile(archive) as source:
+              for item in source.infolist():
+                  path = PurePosixPath(item.filename)
+                  assert not path.is_absolute() and '..' not in path.parts
+                  assert path.parts[0] == 'CHIPTRACK-1.0'
+                  relative = PurePosixPath(*path.parts[1:])
+                  if item.is_dir() or str(relative).startswith('.github/workflows/'):
+                      continue
+                  target = Path(str(relative))
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(source.read(item))
+          downloads = Path('site/downloads')
+          shutil.copyfile(archive, downloads / archive.name)
+          names = ['CHIPTRACK-1.0-source.zip', 'CHIPTRACK-1.0.fwsc', 'CHIPTRACK-Guide-EN.pdf', 'CHIPTRACK-Guide-RU.pdf']
+          checksums = ''.join(hashlib.sha256((downloads / name).read_bytes()).hexdigest() + '  ' + name + '\n' for name in names)
+          (downloads / 'SHA256SUMS.txt').write_text(checksums)
+      - name: Commit reviewed source and website
+        run: |
+          git config user.name 'Serëja'
+          git config user.email '363763787+SerejaChip@users.noreply.github.com'
+          git add .
+          git commit -m 'Publish CHIPTRACK 1.0 source, browser instrument and guides'
+          git push origin main
