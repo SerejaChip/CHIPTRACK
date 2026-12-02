@@ -1,5 +1,5 @@
 import {MIDIInput,MIDILearn,CHIPTRACKInput,targets,requestInputAccess} from './fm1-controller.js';
-import {t,setMessage,translateAttributes} from '../i18n.js';
+import {t,setMessage,translateAttributes} from '../i18n.js?v=20261202grid1';
 
 export function setupMIDI({ensureAudio,onControl,onMIDI,onReset}) {
   const $=s=>document.querySelector(s),button=$('#connect-fm1'),box=$('#fm1-connection');
