@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Generate the matching RU/EN guide pair with the same verified layout."""
+import make_guide as g
+from reportlab.platypus import SimpleDocTemplate,Spacer
+from reportlab.lib.colors import HexColor
+import shutil
+g.story.clear();g.sections.clear()
+section,text,heading,table,note,screenshot=g.section,g.text,g.heading,g.table,g.note,g.screenshot
+g.story.append(Spacer(1,650))
+section('Start playing','01 / YOUR FIRST MINUTES')
+screenshot('live','Start: ARP LIVE','After the intro, CHIPTRACK opens LIVE with GRID C and LEAD 1 VIBRATO selected for the keys. Use the physical MASTER knob to set the output level.')
+heading('Choose a sound')
+table([('SEQ','Open PRESETS. Press it again to close the window.'),('SELECT / ALGORITHM / K4','Choose a row. GLO opens a folder; on a preset, it selects the sound and closes the window.'),('EDIT on a preset','Expand its phrase motif, instruments and tables. Open an attribute to edit it.'),('PRESETS knob','Browse sounds quickly. In LIVE, this selects from the lead bank.')])
+heading('Record your first phrase')
+text('Press HOME to open SONG. Press GLO on an empty cell, then OCT+ + GLO to enter CHAIN. Insert a phrase reference with GLO, then use OCT+ + GLO again to enter PHRASE.')
+text('Press REC. With playback stopped, enter notes using the keys. To record in time, press REC and then PLAY: four count-in clicks play before recording starts.')
+note('Save manually. HOME + SAVE opens SAVE/LOAD. Select + NEW PROJECT, press SAVE, enter a name and press SAVE to confirm.')
+
+section('Controls and navigation','02 / BUTTONS AND KNOBS')
+text('A small battery beside SONG, CHAIN, PHRASE, ARP and SCALE LEAD shows approximate charge with a solid fill. It is not a precise percentage or a charging indicator. The browser hides it when no battery measurement is available.',g.small)
+table([('HOME','Open SONG, the main arrangement view.'),('FX','Open PROJECT settings with TEMPO selected.'),('SEQ','Open or close PRESETS.'),('ARP','Enable the arpeggio section and cycle its tabs: LIVE, SCALE ARP, ARP.PRES, then close the window.'),('ENV','Open or close ADSR. The envelope stays active after you leave.'),('LFO','Open or close SCALE LEAD.'),('OCT+ + GLO / OCT- + GLO','Enter the selected cell (forward) / return to its parent.'),('ALGORITHM / K4','In SONG, CHAIN, PHRASE and TABLE: select a column / row.'),('SELECT','Scroll SONG, PHRASE and TABLE. In CHAIN, change the value.'),('K1 / K2 / K3','Edit the selected cell.'),('HOME + SAVE','Open project SAVE/LOAD.'),('HOME + PLAY','Stop playback and reset sounding notes.')],headers=['Control','Action'])
+text('For a shortcut, hold the first button and press the second. A double press means two quick presses of the same button. OCT shortcuts do not change the keyboard octave.',g.small)
+
+section('Build a track','03 / SONG → CHAIN → PHRASE')
+screenshot('song','Five parallel tracks','PU1, PU2, WAV, NOI and UNI. Each SONG cell refers to a CHAIN. Occupied cells on the starting row play in parallel.')
+table([('SONG','Arrangement rows containing chain references.'),('CHAIN','Up to 16 phrase references, with TSP transposition.'),('PHRASE','16 rows containing NOTE, INSTR and CMD.'),('INSTR','Sound type, volume, envelope and a TABLE reference.'),('TABLE','A sequence of volume, pitch and command changes.')])
+text('Object numbers are hexadecimal: 09 is followed by 0A, 0B … 0F, then 10. A project has 128 CHAIN slots numbered 00..7F, 64 PHRASE slots, 32 instruments and 32 tables.')
+heading('The same number means the same object')
+text('If two cells refer to the same PHRASE, editing its notes changes both. Double-press GLO to make an independent copy. Cloning CHAIN and PHRASE keeps their instruments and tables shared.')
+note('PLAY in SONG starts on the selected row. It does not pick up material from earlier rows: an empty parallel cell on the starting row stays silent.')
+
+section('Edit and copy','04 / CELLS, SELECTION AND DEEP CLONING')
+table([('GLO on an empty reference','Insert the last used value. If there is no previous value, allocate an initial object.'),('GLO, GLO on a reference','Make an independent copy. Its new number becomes the value for the next insertion.'),('EDIT, EDIT','Clear a cell. On NOTE, clear both the note and its INSTR reference.'),('Tap and release SEL','Enter selection mode. SEL blinks. Adjust the selection with K4 / ALGORITHM.'),('ENV while selecting','Copy the selected content.'),('LFO while selecting','Cut the selected content.'),('EDIT while selecting','Delete the selected content.'),('FX while selecting','Deep-clone chains and phrases.'),('SAVE with a clipboard','Paste once, then clear the clipboard.'),('OCT+ + SAVE','Paste and keep the clipboard for repeated use.')],headers=['Action','Result'])
+heading('What becomes independent?')
+text('<b>SONG:</b> the CHAIN and its PHRASE objects. <b>CHAIN:</b> the PHRASE. <b>INSTR from PHRASE:</b> a new instrument sharing the same TABLE. <b>TABLE from INSTR:</b> a new independent table.')
+text('Deleting a reference does not run PURGE (permanently removing unused content). You can select it again by number. There is no undo/redo. Use PURGE in settings to reclaim unused objects.',g.small)
+
+section('Record in time','05 / REC, PLAY AND THE METRONOME')
+screenshot('phrase','PHRASE: one row, one event','NOTE sets the note, INSTR refers to its instrument, and CMD changes its behavior. An empty row cannot receive an INSTR reference without a note.')
+heading('Two ways to enter notes')
+text('<b>REC without PLAY:</b> step entry from the keyboard. <b>REC, then PLAY:</b> four count-in clicks at the project tempo, followed by recording during playback. The metronome keeps clicking throughout the recording.')
+text('In CHAIN, recording on an empty reference creates a PHRASE automatically. When it ends, a new phrase is created while the chain has room. In SONG, recording can continue through subsequent phrases and chains.')
+text('For a click during normal playback, enable METRONOME directly below TEMPO in PROJECT. Recording and count-in use the click regardless of this setting.')
+heading('Keyboard entry and GLO entry')
+text('The keyboard plays the selected sound. The first note entered manually with GLO uses a track instrument: PULSE for PU1/PU2/UNI, WAVE for WAV and NOISE for NOI. After recording a keyboard note, GLO adopts that recorded instrument.')
+note('A drum one-shot records as a single event without erasing later rows. An ARP preset with an attached motif records its note pattern.')
+
+section('Shape an instrument','06 / INSTR AND ADSR')
+screenshot('instr','Play the sound you are editing','In INSTR, the keyboard plays the open instrument. Explicitly changing an INSTR number in PHRASE also selects that instrument for the keys.')
+table([('SELECT / ALGORITHM','Choose an INSTR row.'),('One parameter','K1, K2, K3 or K4 changes its value.'),('Two parameters','K3 changes the left field, K4 the right. On ENV, the four knobs control the four stages.'),('TYPE / VOLUME','Sound engine and instrument level.'),('TABLE','TICK / STEP and table number. -- means no table is attached.'),('TEST PHRASE + GLO','Open this instrument’s test phrase.')])
+heading('Envelope')
+text('<b>K1 Attack</b> sets the rise time. <b>K2 Decay</b> sets the fall toward <b>K3 Sustain</b>. <b>K4 Release</b> sets the fade after key release. A/D/R show time values; Sustain uses discrete levels.')
+text('When a LIVE chord is released, its arpeggio keeps stepping and fades over the Release time. Loop TEST PHRASE, return to INSTR with OCT- + GLO, and shape the sound while it plays.')
+text('Opening SCALE, ARP or PRESETS from ADSR closes ADSR. Closing the new window then returns to SONG.',g.small)
+
+section('Tables and waves','07 / TABLE, SYNTH AND W')
+heading('What TABLE does and when to use it')
+text('TABLE is a 16-row sequence that changes an instrument’s sound. VOL controls volume, TSP shifts pitch in semitones, and the two CMD columns apply effects. Use it to change timbre, pulse the volume or move sound between left and right. Attach a table by choosing its number in the TABLE row of INSTR.')
+text('<b>TICK:</b> the table runs automatically while a note sounds. Use it for changes within a held note, such as a sequence of pulse-width changes with W.')
+text('<b>STEP:</b> the table advances when a note is triggered again with the same instrument. Holding a note does not automatically advance it to the next row. Use this for a different timbre or transposition on successive notes.')
+text('Use explicit H commands for repeating effects. The factory MORZE and PULSE LR loops are programmed in TABLE. H00 returns to the beginning of the table; HFF stops the transport.')
+heading('W on a PULSE instrument')
+text('W selects one of four pulse widths: 12.5%, 25%, 50% and 75%. PHRASE and TABLE display waveform symbols, and K2/K3 cycle through the four positions. Different W values on successive rows change the timbre step by step.')
+table([('Steps 0..7','W: 75% → 50% → 25% → 12.5% → 25% → 50% → 75% → 50%'),('Other engines','W has a different role on WAVE and KIT. Their numeric parameters remain; they do not represent the four PULSE widths.')])
+heading('SYNTH and KIT')
+text('SYNTH selects both fields together: K3 changes START and K4 changes END. These settings control the waveform and its evolution inside the wave synthesizer.')
+text('Two built-in kits: 808 (15 hits) and 909 (11 hits), 4-bit mono. An instrument uses one KIT at a time. Keyboard notes cycle through the bank’s samples. PHRASE shows the drum name for KIT instruments. KICK 1 BASE is intended for the low register.')
+note('NOISE uses the pitch and SHAPE/S behavior studied in LSDJ 3.8.7. S changes the noise character. Other commands depend on the sound engine.')
+
+section('Command reference','08 / ONE LETTER AND TWO HEX DIGITS')
+text('K1 chooses the letter, K2 the high digit and K3 the low digit. On an empty CMD, the first turn inserts the last chosen command with value 00. Behavior depends on the engine and on whether the command is in PHRASE or TABLE.',g.small)
+table([('A','Select a table.'),('B','Note probability in PHRASE; conditional jump in TABLE.'),('C','Three-note arpeggio. C00 resets it.'),('D','Delay a note in PHRASE.'),('E','Channel volume/envelope, separate from CHIPTRACK ADSR.'),('F','Shift the WAVE frame or KIT window.'),('H','Jump/loop. HFF stops the transport.'),('K','Cut the sound after a specified time.'),('L','Pitch transition/legato; KIT has different behavior.'),('M','Left and right master volume.'),('O','Route the sound to the left/right output.'),('P','Change pitch over time.'),('R','Retrigger the sound.'),('S','PULSE sweep, NOISE SHAPE change or KIT window control.'),('T','Tempo: 28..FF = 40..255 BPM; 00..27 = 256..295 BPM.'),('V','Vibrato; applied to KIT parameters on KIT.'),('W','PULSE width; WAVE/KIT waveform or window movement.'),('Z','Randomize parameters of the preceding command.')],widths=[55,g.WIDTH-55],headers=['CMD','Purpose'])
+text('G is removed. A single project SWING setting controls rhythmic offset. Some commands do not apply to NOISE. Hardware-exact Game Boy emulation is not claimed.',g.small)
+
+section('Three ARP modes','09 / LIVE, SCALE ARP AND ARP.PRES')
+screenshot('live','LIVE: arpeggiate your chord','Hold two or three notes at once. With GRID C, they alternate rapidly to create the C command arpeggio effect. PRESETS changes the lead, K2 selects GRID and K3 sets the octave range. LIVE keeps working after you leave the window.')
+table([('LIVE','GRID: 1/4, 1/8, 1/16 or C. SEL toggles SUSTAIN to hold the entered notes.'),('SCALE ARP','Arpeggios on the degrees of a selected key. K1 root, K2 MAJ/MIN, K3 GRID, K4 register.'),('ARP.PRES','ARP preset list. EDIT expands the contents. GLO selects a sound and closes the window.')])
+text('Single ARP presses cycle LIVE → SCALE ARP → ARP.PRES → close. Double-press ARP from SONG, CHAIN or PHRASE to disable the arpeggio and restore the previous lead. Double-press again to restore the last ARP without opening its window.')
+text('ARP stays brightly lit while an arpeggio is active. ENV Release applies to the whole released LIVE chord. REC and REC + PLAY record LIVE just as they record other playing modes.')
+note('SUSTAIN holds notes for the arpeggiator. Release controls the fade after key release. They serve different purposes. SEL + K2 changes the remembered-note limit.')
+
+section('Play in key','10 / SCALE LEAD AND SCALE ARP')
+heading('SCALE LEAD with LFO')
+text('Press LFO. The first field defaults to OFF. Choose the root, then MAJ/MIN and a scale. Matching notes light up; other notes neither sound nor record. Press LFO again to close the window.')
+table([('K1','OFF or root C..B.'),('K2','MAJ / MIN.'),('SELECT / ALGORITHM / K3 / K4','Scale.'),('Double-press LFO','Disable or restore the last chosen key.'),('Bright LFO indicator','The key filter is enabled.')])
+heading('Scale order')
+text('NATURAL → HARMONIC → MELODIC → BLUES → PHRYGIAN. The blues scale follows the harmonic and melodic variants.')
+heading('SCALE ARP')
+text('SCALE ARP creates arpeggios; SCALE LEAD filters the individual notes you play. Their settings are independent. In SCALE ARP, SELECT chooses the scale and ALGORITHM chooses the JAZZ variant. Defaults are C major and C harmonic minor, with a 576 ms Release.')
+text('A C command in a table creates its own rapid pitch cycle. SCALE ARP also generates an arpeggio, so leaving both active would make C alter the notes chosen by SCALE ARP. Before enabling the mode, CHIPTRACK checks the instrument’s table and linked tables and offers to remove their C commands.')
+text('OCT- removes only C commands and enables SCALE ARP. VOL, TSP and other commands remain; shared tables are copied when needed to protect other instruments. OCT+ cancels without changes. This edits the current project or preset draft; writing it to a saved file is a separate action.')
+note('Scale-note lighting remains visible in other windows, including ENV. SCALE and TEST settings belong to the current session. Recorded notes are saved with the project.')
+
+section('Save and manage memory','11 / PROJECTS AND PRESETS')
+screenshot('files','Project SAVE/LOAD','HOME + SAVE opens the list. SELECT, ALGORITHM or K4 selects a row. The empty row is called + NEW PROJECT.')
+table([('SAVE','Open a blank name field, then press SAVE to write the project.'),('EDIT','Load the selected saved project.'),('ENV','Rename a saved project.'),('LFO','Delete a saved project after confirmation.'),('Name entry','SELECT / ALGORITHM: cursor. K1..K4: character. EDIT: Backspace. FX: cancel.')])
+heading('SAVE in editors with an empty clipboard')
+text('In INSTR, save the instrument and its TABLE without a phrase. In PHRASE, save the motif with its instruments and tables. In CHAIN, use the phrase under the cursor. Tick the components to include, choose NEXT, a folder and a name, then confirm.')
+text('In PRESETS, SEL renames the selected preset and saves its name immediately. RESET PRESETS restores one or all factory presets without resetting user presets.')
+note('Deleting references keeps the objects until PURGE. PURGE SEQ reclaims unused chains/phrases; PURGE INSTR separately reclaims instruments/tables. There is no autosave.')
+
+section('Tempo, mixer and sync','12 / PROJECT AND MIDI')
+screenshot('settings','Quick access to tempo','FX opens PROJECT with TEMPO selected. ALGORITHM chooses a row, SELECT scrolls the page, and K3/K4 change its value.')
+table([('TEMPO / SWING','Project tempo and a single swing setting.'),('METRONOME','Click during normal PLAY. Always active while recording.'),('MIXER: SELECT','Select a track.'),('MIXER: ALGORITHM, K1, K2, K3, K4','PU1, PU2, WAV, NOI and UNI volumes, respectively.'),('SYNC','INTERNAL, AUTO, MIDI IN or USB MIDI.'),('MIDI CHANNEL / BEATS/BAR','OMNI or channel 1..16, and the number of beats per bar.')])
+text('Clock, Start, Continue, Stop and Song Position Pointer are accepted. Correct downbeat alignment needs transport/position information and the project meter. MIDI Clock alone provides pulse timing, not the beat number.')
+text('Use USB DEVICE with a computer and USB HOST with a USB MIDI keyboard with suitable power/hub support. Computer USB HID keyboards and TRS MIDI output are not implemented.',g.small)
+
+section('Keep it beside your FM1','13 / QUICK REFERENCE')
+table([('OCT+ + GLO / OCT- + GLO','Enter the selected cell (forward) / go back.'),('EDIT + OCT- / OCT+','In PHRASE: previous/next phrase in the current CHAIN. In CHAIN: previous/next chain along the SONG track.'),('SEQ + OCT- / OCT+','In PHRASE/CHAIN: adjacent track. In INSTR: previous/next used instrument number. In TABLE: adjacent table number.'),('SEL → ENV / LFO / EDIT / FX','Select → copy / cut / delete / deep-clone.'),('SAVE / OCT+ + SAVE','Paste once / paste and keep the clipboard.'),('ENV / LFO / ARP / SEQ','Envelope / SCALE LEAD / arpeggios / presets.'),('HOME + SAVE','Project save and load.')],headers=['Shortcut','Purpose'])
+heading('If sound stops or memory fills up')
+text('<b>No sound:</b> check MASTER, MIXER, instrument VOLUME, engine type, octave and SCALE filter. KICK 1 BASE needs a low register. KIT samples wrap around across the keyboard.')
+text('<b>NO FREE SPACE:</b> you may have reached the instrument, phrase or table limit, even with few visible SONG cells. Save your project before reclaiming unused objects with PURGE.')
+text('<b>Another pattern changed:</b> it probably shares the same object number. Use GLO, GLO to make an independent copy. For a separate TABLE, clone it from INSTR.')
+text('<b>In the browser:</b> press SWITCH ON first. Drag knobs to turn them; use the mouse wheel or arrow keys for fine adjustment. Use button locks for shortcuts. Use SAVE inside the instrument to save projects in this browser.')
+text('CHIPTRACK r45 guide, 2 December 2026. Instrument concept and LEAD/ARP/NOISE presets by Serëja. Screens are captured from the running C renderer. Full Game Boy hardware emulation is not claimed.',g.small)
+
+def page(c,doc):
+ c.saveState();c.setFillColor(g.P);c.rect(0,0,g.W,g.H,fill=1,stroke=0)
+ if doc.page==1:
+  c.setFillColor(g.A);c.rect(0,0,g.W,g.H,fill=1,stroke=0);c.setFillColor(g.D);c.setFont('CTB',15);c.drawString(40,g.H-66,f'SERËJA / M-VAVE FM-1 / {g.tag}');c.setFont('CTB',63);c.drawString(36,g.H-155,'CHIPTRACK');c.setFont('CT',27);c.drawString(40,g.H-205,'Play. Record. Shape your sound.');c.setFont('CT',15);c.drawString(40,g.H-242,'Firmware user guide');c.drawString(40,g.H-264,'AMBER / GRAY');c.setFillColor(g.G);c.roundRect(128,205,340,340,18,fill=1,stroke=0);c.drawImage(str(g.screens/'presets.png'),148,225,300,300,mask='auto');c.setFont('CTB',17);c.setFillColor(g.D);c.drawString(40,132,'One note starts a track.');c.setFont('CT',11);c.drawString(40,105,'SONG / CHAIN / PHRASE / INSTR / TABLE');c.drawString(40,58,'2 December 2026 · English edition · 14 pages')
+ else:
+  c.setFillColor(g.A);c.rect(0,g.H-44,g.W,44,fill=1,stroke=0);c.setFillColor(g.D);c.setFont('CTB',13);c.drawString(40,g.H-28,'CHIPTRACK');c.setFont('CT',10);c.drawRightString(g.W-40,g.H-28,f'Serëja / {g.tag} / AMBER / GRAY');c.setStrokeColor(HexColor('#CDBB94'));c.line(40,44,g.W-40,44);c.setFont('CT',9);c.setFillColor(g.B);c.drawString(40,28,'Firmware user guide');c.drawRightString(g.W-40,28,f'{doc.page:02d} / 14')
+ c.restoreState()
+path=g.out/'CHIPTRACK-Guide-EN.pdf'
+doc=SimpleDocTemplate(str(path),pagesize=(g.W,g.H),leftMargin=40,rightMargin=40,topMargin=68,bottomMargin=58,title=f'CHIPTRACK {g.tag} | User Guide',author='Serëja',subject='CHIPTRACK controls and workflow for M-VAVE FM-1')
+doc.build(g.story,onFirstPage=page,onLaterPages=page);shutil.copy2(path,g.site/'downloads'/path.name)
+print(path)

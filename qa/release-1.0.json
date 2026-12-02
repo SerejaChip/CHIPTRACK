@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "date": "2026-12-02",
+  "base": "r49",
+  "battery_render_cases": 576,
+  "battery_stock_thresholds": [
+    531,
+    561,
+    591
+  ],
+  "hysteresis_adc_counts": 4,
+  "no_battery_flash_writes": true,
+  "audio_presets_fonts_unchanged": true,
+  "native": {
+    "target": "pi32v2/ac791n",
+    "compiler": "clang version 23.1.5 (https://github.com/jvitkauskas/pi32v2-llvm 60b0340f47083cf088903030a9b55d8a65525dde)",
+    "bluetooth": false,
+    "wifi": false,
+    "headphone_detection": true,
+    "speaker_downmix": "(L+R)/2; headphones and USB stereo",
+    "public_assets": true,
+    "identity": "FM-1_731000100",
+    "lcd_panel_sequence_bytes": 84,
+    "sections": {
+      ".text": 318516,
+      ".ram_text": 3160,
+      ".data": 92
+    },
+    "image_bytes": 321768,
+    "image_limit": 409532,
+    "flash_spare_bytes": 87764,
+    "sram_static_bytes": 249808,
+    "sram_spare_bytes": 225328,
+    "sram_required_spare": 8192,
+    "project_blocks": 191,
+    "block_bytes": 512,
+    "project_arenas_bytes": 204800,
+    "preset_slots": 16,
+    "preset_arenas_bytes": 262144,
+    "data_start": 430080,
+    "data_end": 909312,
+    "image_sha256": "39915cd0b1002802f45b2877691b1f36be7d67f8fcb9a1ffef9db1cc097a6e36",
+    "loader_bytes": 9388,
+    "entry_checked": true,
+    "ram_driver_has_no_calls": true,
+    "required_symbols_checked": true,
+    "extra_font_bank_linked": false,
+    "hardware_tested": false,
+    "flash_fit": true,
+    "ram_fit": true,
+    "package_created": false,
+    "device_written": false
+  },
+  "package": {
+    "package": "build/fm1-base-public/review-only/CHIPTRACK-1.0-REVIEW.fwsc",
+    "identity": "FM-1_731000100",
+    "loader_identity": "ota-FM-1_731000100",
+    "hardware_model": "FM-1",
+    "usb_product": "CHIPTRACK",
+    "bytes": 439136,
+    "sha256": "b6c582dcee21ce2e01f70393e0fa5670fc8d37c6f110b0ce80345df342d93a7d",
+    "image_sha256": "39915cd0b1002802f45b2877691b1f36be7d67f8fcb9a1ffef9db1cc097a6e36",
+    "sdk_sha256": {
+      "uboot.boot": "4e3b4c220dc96641cb5a723f41e68ce41d5261ae9434bb33fbd7f2c59976ded4",
+      "cfg_tool.bin": "276579954f076886a6a7694f65dc71c034a63a2c204b76749065c0ac7b010d1b",
+      "cfg/eq_cfg_hw.bin": "41167491bffed4651750719c973d2758adeb9021a5670d02d6a53c85ed80ea7d"
+    },
+    "flash_image_bytes": 430080,
+    "app_write_begin": 16384,
+    "app_write_end_exclusive": 430080,
+    "boot_area_preserved": true,
+    "data_initialization_included": false,
+    "package_round_trip_verified": true,
+    "loader_round_trip_verified": true,
+    "installer_parser_accepts": true,
+    "hardware_tested": false,
+    "device_written": false,
+    "first_install": "M-Flasher after a verified independent recovery route; not the Echofield installer",
+    "blocked_by": [
+      "Foreign SHRUB storage needs explicit initialization before project saves",
+      "First hardware boot, DSP load and stack tests are pending"
+    ]
+  },
+  "physical_1_0_tested": false,
+  "browser_ui_checked": [
+    "start",
+    "HOME",
+    "note",
+    "EN/RU"
+  ],
+  "guides": {
+    "EN": {
+      "pages": 14,
+      "sha256": "16540c2c9cd892124041d81fc1e34505028deb3fcc0bcbe7d8f195ad8ba8a362"
+    },
+    "RU": {
+      "pages": 14,
+      "sha256": "98c4cab0a12873f3f29d8b01d3d478d9d2200008dc84165616f05a21b0c9af6b"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "path": "808-fischer/bd8/BD0000.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0000.WAV",
+    "bytes": 22096,
+    "sha256": "7bdb70b44c216ffd4b4188d49a868532f462c180fab1f087b0e75b5a9f40fa07",
+    "git_blob": "5d1e58bef829a1c8d1e0cdf6e72c958fa8064716"
+  },
+  {
+    "path": "808-fischer/bd8/BD5025.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD5025.WAV",
+    "bytes": 44146,
+    "sha256": "e03a495e6c436554bffbffea88f21232a425b32a958b7cb6b24d65a0cb396593",
+    "git_blob": "5951d013301a7afba3203b4272a8ef2418060682"
+  },
+  {
+    "path": "808-fischer/bd8/BD0050.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/bd8/BD0050.WAV",
+    "bytes": 132346,
+    "sha256": "7f25e10c782f4a99c57ca346743a912e9104a414a3a22d06595329b3370d4362",
+    "git_blob": "d5fdfab4659ff38867b9a9c541c24a255621b333"
+  },
+  {
+    "path": "808-fischer/sd8/SD5050.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/sd8/SD5050.WAV",
+    "bytes": 44146,
+    "sha256": "6dcbf8acd5cee6d6b7955d26c6b57d8ca413f1ae1c7caafaaec780d83f08d712",
+    "git_blob": "0eb2dc0dcc112847b265af4046fca88f6d0bc287"
+  },
+  {
+    "path": "808-fischer/ch8/CH.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ch8/CH.WAV",
+    "bytes": 22094,
+    "sha256": "c9f30ff2b4d73b03f41960e504e03c54e9a59697af666fe4d155bab9cd1ccae6",
+    "git_blob": "ffc5951ddfc3801f947579f7994bcab2ca42edf1"
+  },
+  {
+    "path": "808-fischer/oh8/OH50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/oh8/OH50.WAV",
+    "bytes": 44146,
+    "sha256": "84ae3220fab2396380fb6ba6032bcec7c55a6d3f621d30a13c11fdeaa099aff7",
+    "git_blob": "a0fde523e8b1a3142ddf70f806dd02422a8aad30"
+  },
+  {
+    "path": "808-fischer/ht8/HT50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ht8/HT50.WAV",
+    "bytes": 88246,
+    "sha256": "7e0b9eddd95379298aacbf1520929f586191788d9e0841ad752d84bdde910d88",
+    "git_blob": "f924cbe477b119bcea85dec1d6afca613a17cf1c"
+  },
+  {
+    "path": "808-fischer/mt8/MT50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/mt8/MT50.WAV",
+    "bytes": 88246,
+    "sha256": "81bbc63110a21c5d1ff28572734f2969f96db9a2ca7e304e52b4f808de905927",
+    "git_blob": "e1a1213a9d40a9520f18e39106d5d4bd2423d5fa"
+  },
+  {
+    "path": "808-fischer/lt8/LT50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lt8/LT50.WAV",
+    "bytes": 88246,
+    "sha256": "d3720682985a9621c4a67749dfd5336fa4f25564ef7ea2e633ac8ff5fdd64eda",
+    "git_blob": "b523e38c42b176bdeb02fa5ebe1ad9063bde36cf"
+  },
+  {
+    "path": "808-fischer/cy8/CY5050.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cy8/CY5050.WAV",
+    "bytes": 220546,
+    "sha256": "3aad28641774c1e7a5502f40ec76d1b219192631547e308ce74c6d4a1c5e70a0",
+    "git_blob": "f94d6d5dafa13d0f388f074ae3c74b13406642ed"
+  },
+  {
+    "path": "808-fischer/hc8/HC50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/hc8/HC50.WAV",
+    "bytes": 44146,
+    "sha256": "ee4354b1fb79126e455a5343161f5c1e78165874df8a74dece78cbb5b6964af9",
+    "git_blob": "a83f5c17d54d64840dc8a8b53bd9ce1c9aeccf6d"
+  },
+  {
+    "path": "808-fischer/lc8/LC50.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/lc8/LC50.WAV",
+    "bytes": 44146,
+    "sha256": "6591f57bbbdb891819a0ce6ce5b3bfd12d24da9f7f413243ef37b2593d1a7393",
+    "git_blob": "13b004c75bd73eeca9c82ae4fdd4db9ff32a41b0"
+  },
+  {
+    "path": "808-fischer/ma8/MA.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/ma8/MA.WAV",
+    "bytes": 22094,
+    "sha256": "7b17cc2973fe55233c6ece7b341adb4d04a44b12527582102591c8981a586451",
+    "git_blob": "a83b006139aafaaf6a64a4215adaa6a59c85c5da"
+  },
+  {
+    "path": "808-fischer/rs8/RS.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/rs8/RS.WAV",
+    "bytes": 22096,
+    "sha256": "20d5cd385c0f8c3a24bbfe78c2e2747776841ede6185bc0fe93f97f0b455b89c",
+    "git_blob": "c5a54c77a27ed9776b74890b4ffe1016b1202e13"
+  },
+  {
+    "path": "808-fischer/cl8/CL.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cl8/CL.WAV",
+    "bytes": 22094,
+    "sha256": "4f5b72674791ce133a2ad3bd40c9a0e628bad9062eb8f04de27f59dcc8ce5d46",
+    "git_blob": "2344a5872622373eab31f99e75477cf492b924cd"
+  },
+  {
+    "path": "808-fischer/cb8/CB.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cb8/CB.WAV",
+    "bytes": 132346,
+    "sha256": "1468cbd6c75a1f23b50a15968796c256c74893a35aa3824c6663db82c271f28d",
+    "git_blob": "78b5654608470f40e27ae0b54e40cedb4e6224be"
+  },
+  {
+    "path": "808-fischer/cp8/CP.WAV",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/cp8/CP.WAV",
+    "bytes": 176446,
+    "sha256": "376429bb81cb48d1f392a11cd066c32ffb7883d445b2488704ea52e46bb08286",
+    "git_blob": "6e2b7ea108f87133fcaa31f7ae5c9eaa40ae1f4b"
+  },
+  {
+    "path": "808-fischer/LICENSE",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/LICENSE",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "git_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311"
+  },
+  {
+    "path": "808-fischer/README.md",
+    "url": "https://raw.githubusercontent.com/tidalcycles/sounds-tr808-fischer/85fbecf1bec32553395625ea659e2a56dfd7c0e1/README.md",
+    "bytes": 8221,
+    "sha256": "9fd714352f477768fc6120d2225c9f1fb2a452e88ba337c9f8d896c6927682e1",
+    "git_blob": "776ed4ef0b0dd7f7176981baa88ce2de9b631850"
+  },
+  {
+    "path": "909-jgb/presets/tr909/README.md",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/README.md",
+    "bytes": 1956,
+    "sha256": "d8cd016558806791083f1afd77a24502bc019ba7faf5db03e4bd5818a289af29",
+    "git_blob": "76f2348d4bd97eb8290ac16929294debab20092a"
+  },
+  {
+    "path": "909-jgb/presets/tr909/LICENSE-CC-BY-4.0.txt",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/LICENSE-CC-BY-4.0.txt",
+    "bytes": 18657,
+    "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "git_blob": "da6ab6cc8f333d7e89a99812866df8f24374d47c"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/036-bass-drum-1.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/036-bass-drum-1.wav",
+    "bytes": 13274,
+    "sha256": "0944666562c3cc2fe6cf423da6c60b1422baad9c92fd7ec9809a56fb9adf7c18",
+    "git_blob": "c873003f6aacacc0b939c793b249108de5bcd425"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/038-acoustic-snare.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/038-acoustic-snare.wav",
+    "bytes": 9746,
+    "sha256": "6c243bc4cd6b0c294f81d50f1eb7fbf400d1051134586a52849e46402ed23791",
+    "git_blob": "59dee5d992b0c45fe71c7cfe0f504f9aae819630"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/050-high-tom.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/050-high-tom.wav",
+    "bytes": 13274,
+    "sha256": "2d31a078f3f1a9fa90393ad21c75954f963692894e83b1700a7ea9d1e2a1cfee",
+    "git_blob": "f5b067ae4e58beabc7d3c8b6cb99a8ff26cc5429"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/047-low-mid-tom.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/047-low-mid-tom.wav",
+    "bytes": 14156,
+    "sha256": "35b0f34333bf53ab9d2b3ed2efec25238495e3c65259caa0c5ada8ea19cb2c24",
+    "git_blob": "6df8b96fd44f3c989f1bfd90bfe0970618f7d703"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/045-low-tom.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/045-low-tom.wav",
+    "bytes": 17684,
+    "sha256": "ac5c7ce0431c854681d561e5e06b903ed1da13bbdd8af5d0675e10203e8d016c",
+    "git_blob": "4007bfa71aeb9878adad6dfa0a094784c5038878"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/037-side-stick.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/037-side-stick.wav",
+    "bytes": 2250,
+    "sha256": "42e8239089b6c7a86657041d08b119b964d10dab0920f88bc4631158e31304e6",
+    "git_blob": "575e024336f7319a8cb49068933996ed6b17a678"
+  },
+  {
+    "path": "909-jgb/presets/tr909/wav/039-hand-clap.wav",
+    "url": "https://raw.githubusercontent.com/5up-okamura/mmlisp/7e746ce57e243d012294393480e98645f79e7ab1/presets/tr909/wav/039-hand-clap.wav",
+    "bytes": 9746,
+    "sha256": "3ebecd0fe5da284293dd916909972b8ae355daf1d87032e140449502d36c2e1b",
+    "git_blob": "e0ea5b00bd054a877231543a6af504ba09af9619"
+  }
+]

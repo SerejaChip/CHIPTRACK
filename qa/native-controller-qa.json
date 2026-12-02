@@ -1,0 +1,13 @@
+{
+  "firmware": "1.0",
+  "native_packet_count": 319,
+  "all_buttons": 14,
+  "all_keys": 27,
+  "all_encoders": 7,
+  "master": true,
+  "no_duplicate_notes": true,
+  "generic_midi_preserved": true,
+  "queue_stall_recovery": true,
+  "wasm_home_note_release": true,
+  "hardware_tested": false
+}

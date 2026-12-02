@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+/build/
+/output/
+/qa/pdf/
+/qa/*.ppm
+/qa/battery-*.png
+/qa/controller-wire.json

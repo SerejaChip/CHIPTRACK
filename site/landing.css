@@ -1,0 +1,64 @@
+:root{--amber:#f5a000;--dark:#26231e}html{scroll-behavior:smooth;scroll-padding-top:20px}.top{max-width:1320px;padding:24px 40px}.intro-panel{max-width:1260px;margin:auto;padding:62px 30px 40px}.intro-panel .eyebrow,.sound-section .eyebrow,.download-section .eyebrow{color:var(--amber)}.intro-panel h1{font-size:clamp(40px,5.1vw,70px);line-height:1.05;letter-spacing:-2.5px;margin:20px 0}.intro-panel h1 span{color:var(--amber)}.intro-panel .intro{max-width:660px;color:#c9c2b5;font-size:19px}.intro-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:28px 0 0}.outline-button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:15px 24px;border:1px solid #78664a;border-radius:5px;font-weight:700}.play-main{padding:34px 30px 45px}.play-heading h2{font-size:30px;margin:9px 0}.keyboard-help{margin-top:26px;border-top:1px solid var(--line);padding-top:22px;color:#c9c2b5}.keyboard-help summary{cursor:pointer;color:var(--paper);font-size:16px}.keyboard-help .play-notes{margin-top:10px}.keyboard-help h3{color:var(--amber);font-size:20px}kbd{font:14px monospace;color:var(--paper);line-height:2}.sound-section,.download-section{max-width:1240px;margin:auto;padding:70px 30px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:85px}.sound-section h2{font-size:42px}.sound-section p,.download-section p{color:#c9c2b5}.sound-section .flow b{font-size:20px;white-space:nowrap}.download-section h2{font-size:42px}.download-list a{display:flex;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);font-size:16px}.download-list b{color:var(--amber);font-size:14px;text-align:right}.personal-link{font-size:12px}footer{max-width:1240px;padding:30px;color:#a69b88}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:5px}@media(max-width:700px){.top{padding:20px}.top nav{gap:18px}.intro-panel{padding:36px 20px 20px}.intro-panel h1{letter-spacing:-1.8px}.intro-actions{gap:14px}.intro-actions .text-link{padding:10px 0}.play-main{padding:28px 12px}.sound-section,.download-section{grid-template-columns:1fr;gap:24px;padding:40px 20px}.sound-section h2,.download-section h2{font-size:34px}.play-heading h2{font-size:25px}.flow b{font-size:18px}.download-list a{gap:12px}.intro-panel .intro{font-size:17px}.top .wordmark{font-size:22px}.top nav{font-size:14px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* Compact introduction: bring the real instrument into the first viewport. */
+.top{padding:10px 30px;gap:20px}
+.intro-panel{padding:18px 30px 10px}
+.intro-panel .eyebrow{margin:0;line-height:1.3}
+.intro-panel h1{font-size:clamp(30px,3.4vw,46px);line-height:1.04;letter-spacing:-1.5px;margin:8px 0}
+.intro-panel .intro{max-width:1000px;font-size:17px;line-height:1.4;margin:8px 0}
+.intro-actions{margin:12px 0 0;gap:20px}
+.intro-actions .primary,.intro-actions .outline-button{min-height:44px;padding:11px 20px}
+.play-main{padding-top:12px}
+.play-heading .eyebrow{margin:0;line-height:1.3}
+.play-heading h2{font-size:24px;margin:4px 0;line-height:1.2}
+.play-heading .primary{min-height:40px;padding:10px 18px;font-size:14px}
+#status{font-size:14px;min-height:0;line-height:1.4;margin:5px 0 10px}
+@media(max-width:700px){.top{padding:10px 16px;gap:8px 14px}.intro-panel{padding:14px 18px 8px}.intro-panel h1{font-size:30px;letter-spacing:-1px}.intro-panel .intro{font-size:16px;line-height:1.4;margin:8px 0}.intro-actions{gap:9px 12px;margin-top:10px}.intro-actions .primary,.intro-actions .outline-button{font-size:14px;min-height:42px;padding:10px 13px}.intro-actions .text-link{font-size:14px;padding:0}.play-main{padding-top:12px}.play-heading{gap:6px}.play-heading h2{font-size:21px}.play-heading .eyebrow{font-size:12px;letter-spacing:1px}.play-heading .primary{width:auto;min-width:0}.power-overlay{align-items:start}.power-card{margin-top:70px;padding:20px}.power-brand{margin-bottom:18px}}
+/* Keep the three destinations together, immediately below the instrument. */
+.play-main>.intro-actions{margin:24px 0 0}
+.play-main>.demo-actions{margin-top:18px}
+.power-overlay{align-items:start}
+.power-card{margin-top:80px}
+@media(max-width:700px){.top nav+.language-switch{margin-left:auto}.power-card{margin-top:60px}}
+/* Inline manual uses the same paper-white type and dark surface as the site. */
+.inline-guide{max-width:1240px;margin:auto;padding:52px 30px;border-top:1px solid #f5f1e9;overflow:hidden}
+.guide-heading{display:flex;justify-content:space-between;align-items:start;gap:32px;margin-bottom:30px}
+.guide-heading h2{font-size:38px;margin:12px 0}.guide-heading p{max-width:670px;color:#c9c2b5}
+.guide-heading .eyebrow,.guide-page .eyebrow{color:var(--amber)}
+.guide-downloads{display:flex;flex-direction:column;gap:12px;flex-shrink:0}.guide-downloads a{font-size:15px}
+.guide-navigation{display:flex;align-items:center;gap:12px;padding:0 0 20px}
+.guide-navigation select{flex:1;min-width:0;max-width:660px;padding:12px;background:#26231e;color:#f5f1e9;border:1px solid #716957;border-radius:4px;font:inherit}
+.guide-navigation button{width:46px;height:44px;border:1px solid #716957;background:transparent;color:#f5f1e9;font-size:24px;border-radius:4px;cursor:pointer}
+.guide-navigation button:disabled{opacity:.3;cursor:default}#guide-position{min-width:52px;text-align:center;font:14px monospace}
+.guide-pages{display:flex;gap:28px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;position:relative;align-items:start;scrollbar-color:var(--amber) #322d26;scrollbar-width:thin;overscroll-behavior-x:contain}
+.guide-page{flex:0 0 100%;min-width:0;scroll-snap-align:start;box-sizing:border-box;padding:26px 0 28px;color:#e5dfd3;line-height:1.7;font-size:17px}
+.guide-page h3{font-size:32px;line-height:1.2;margin:12px 0 26px;color:#fff}.guide-page h4{font-size:21px;margin:26px 0 8px;color:#fff}.guide-page p{margin:12px 0}.guide-page .eyebrow{font-size:13px;margin:0}
+.guide-page figure{display:flex;align-items:center;gap:28px;margin:0 0 28px}.guide-page figure img{width:180px;height:180px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.guide-page figcaption strong{color:#fff;font-size:19px}.guide-page figcaption p{max-width:650px}
+.guide-page table{border-collapse:collapse;width:100%;table-layout:fixed;margin:18px 0 24px;font-size:16px}.guide-page th,.guide-page td{border-bottom:1px solid #514b42;text-align:left;vertical-align:top;padding:13px 16px 13px 0;overflow-wrap:anywhere}.guide-page td:first-child,.guide-page th:first-child{width:32%;color:var(--amber);font-weight:650}.guide-page th{color:#fff}.guide-note{border-left:3px solid var(--amber);padding:12px 20px;margin:24px 0;background:#29251f}
+.fm1-connection{margin-top:20px;border:1px solid #716957;border-radius:8px;padding:24px}.fm1-connection h3{font-size:22px;margin:0 0 12px}.fm1-connection p{max-width:920px;color:#c9c2b5;font-size:16px}.midi-ports{display:flex;gap:18px;align-items:end;flex-wrap:wrap}.midi-ports label{display:grid;gap:7px;min-width:180px;flex:1}.midi-ports select{width:100%;min-width:0;background:#26231e;color:#fff;border:1px solid #716957;border-radius:4px;padding:12px;font:inherit}.fm1-downloads{display:flex;gap:24px;font-size:15px}.fm1-downloads a{color:var(--amber);text-decoration:underline}
+.hw-button.remote-held,.music-key.remote-held{outline:2px solid #f5a000;outline-offset:-3px;filter:brightness(1.3)}
+@media(max-width:700px){.inline-guide{padding:36px 20px}.guide-heading{display:block}.guide-heading h2{font-size:29px}.guide-downloads{flex-direction:row;flex-wrap:wrap;margin-top:20px}.guide-downloads a{padding:12px;font-size:14px}.guide-navigation{gap:8px;flex-wrap:wrap}.guide-navigation label{width:100%;font-size:14px}.guide-navigation select{width:100%;flex-basis:100%;margin-bottom:6px}.guide-navigation button{width:42px;height:40px}.guide-page{font-size:16px;padding-top:18px}.guide-page h3{font-size:27px}.guide-page h4{font-size:19px}.guide-page figure{align-items:start;gap:16px;flex-direction:column}.guide-page figure img{width:144px;height:144px}.guide-page table{font-size:14px}.guide-page td,.guide-page th{padding:10px 10px 10px 0}.guide-page td:first-child{width:36%}.fm1-connection{padding:18px}.midi-ports label{min-width:100%}}
+
+.midi-learn{border-top:1px solid #716957;margin-top:20px;padding-top:18px}.midi-learn summary{cursor:pointer;font-size:18px;font-weight:700}.midi-learn .midi-ports{gap:12px}.midi-ports button{white-space:nowrap}#midi-activity{font:13px monospace;color:var(--amber)}.fm1-connection .small{font-size:14px;line-height:1.6}
+
+/* Compact, closed by default; native details keeps keyboard access. */
+.keyboard-help summary{color:var(--amber)}
+.compact-section{display:block;padding:20px 30px;border-top:1px solid #f5f1e9}
+.compact-section summary{cursor:pointer;color:var(--amber);font-size:16px;font-weight:700;line-height:1.5;letter-spacing:.6px}
+.compact-section p{font-size:16px;line-height:1.6;max-width:850px;margin:14px 0 0}
+.compact-links{display:flex;gap:14px 28px;flex-wrap:wrap;margin-top:16px}
+.compact-links a{font-size:16px;text-decoration:underline;text-underline-offset:4px;padding:3px 0}
+@media(max-width:700px){.compact-section{padding:18px 20px}.compact-section summary{font-size:15px}.compact-links{gap:12px 24px}}
+
+/* Keep connection actions left and the listening controls right. */
+.instrument-intro{font-size:17px;line-height:1.5;color:#c9c2b5;margin:0 0 14px;max-width:1050px}
+.instrument-toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:20px}
+.instrument-toolbar .intro-actions{margin:0;gap:10px}
+.instrument-toolbar .intro-actions .primary,.instrument-toolbar .intro-actions .outline-button{font-size:14px;padding:11px 14px}
+.instrument-toolbar .demo-actions{margin:0 0 0 auto;display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+.instrument-toolbar .demo-actions label{display:flex;align-items:center;gap:8px;font-size:14px;white-space:nowrap;width:auto}
+.demo-actions input[type=range]{width:100px}
+.demo-actions button{font-size:14px;min-height:44px;padding:10px 12px;white-space:nowrap}
+.demo-actions #audio-toggle{min-height:44px;padding:10px 12px}
+.keyboard-help .play-notes,.play-page .play-notes{grid-template-columns:1fr}
+.compact-links a.outline-button{padding:12px 18px;min-height:46px;text-decoration:none;font-size:16px}
+@media(max-width:700px){.instrument-intro{font-size:16px}.instrument-toolbar{gap:14px}.instrument-toolbar .demo-actions{width:100%;gap:10px}.instrument-toolbar .intro-actions{gap:9px}.demo-actions button{font-size:13px;padding:10px}.demo-actions input[type=range]{width:90px}.compact-links a.outline-button{width:100%}}

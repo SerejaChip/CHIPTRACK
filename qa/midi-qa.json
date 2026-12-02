@@ -1,0 +1,14 @@
+{
+  "input_only": true,
+  "sysex": false,
+  "no_identity_or_version_gate": true,
+  "arbitrary_port_name": true,
+  "hotplug_and_switch": true,
+  "learn_cc_and_notes": true,
+  "learn_relative_modes": true,
+  "wasm_notes_24_60_96": true,
+  "sustain": true,
+  "all_channels": true,
+  "disconnect_releases": true,
+  "mouse_held_survives_disconnect": true
+}

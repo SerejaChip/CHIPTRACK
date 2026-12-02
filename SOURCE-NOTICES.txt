@@ -1,0 +1,34 @@
+CHIPTRACK 1.0 - source and asset notices
+
+CHIPTRACK is a five-track tracker for M-VAVE FM-1, by Serëja.
+LEAD, ARP and NOISE presets were created by Serëja. They contain synthesis
+parameters, tables and phrases, not sampled PCM. Editable recipes are supplied.
+
+808: Michael Fischer / Technopolis, distributed by TidalCycles under CC0 1.0.
+909: seven analog hits by Janne G:son Berg, cut/published by altemark under
+CC BY 4.0, using the processed MMLisp versions by Hiroshi Okamura / 5&UP.
+The hats, crash and ride are original synthesized CC0 replacements.
+CHIPTRACK converts these sounds to mono 4-bit PCM at 11468 Hz with low-pass
+resampling, DC removal, level scaling and short boundary fades.
+See assets/kits/public/README.txt, downloads.json, manifest.json and retained
+licenses for exact source URLs, credits, modifications and hashes.
+
+CHIP CLASSIC and SOLID: original glyph drawings, CC0 1.0. The generator in
+tools/chip/solid_font.py and solid_drawings.py reads no external font or ROM.
+Cell sizes and the area-coverage renderer match the installed r47 build.
+See assets/fonts/chip-solid/README.txt and LICENSE.txt.
+
+Application code: GPLv3 with the FM1 SDK linking permission in LICENSE.md.
+Native platform and browser installer: fm1-base / Felucca BSP, MPL-2.0.
+Original copyrights and licenses remain under third_party/fm1-base.
+CHIPTRACK modifications cover the adapter, UI/audio/storage, flash layout,
+USB identity and matching RAM updater. The web installer retains the
+copyrights of Charles Vestal, Leo Kuroshita and Chris Farrell.
+
+Native packaging uses three pinned JieLi AC79 SDK resources, described by
+fm1-base as Apache-2.0. The external SDK and compiler are not included.
+Compiler and WASI runtime notices are in LICENSES. The platform's Terminus
+build font is SIL OFL 1.1; its linked-away faces are not the tracker font.
+The user-supplied lemon intro is included as CHIPTRACK artwork.
+No LSDJ ROM, LSDFonts artwork, research recordings or device backups ship.
+This project is not affiliated with or endorsed by M-VAVE or Roland.

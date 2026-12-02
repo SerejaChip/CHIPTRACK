@@ -1,0 +1,509 @@
+[
+  {
+    "id": "USR28",
+    "name": "LEAD 1 Vibrato",
+    "compiled": true,
+    "bytes": 558,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR31",
+    "name": "LEAD 2",
+    "compiled": true,
+    "bytes": 565,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR32",
+    "name": "LEAD 3 Loop",
+    "compiled": true,
+    "bytes": 574,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR35",
+    "name": "LEAD 4 Arpy",
+    "compiled": true,
+    "bytes": 582,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR27",
+    "name": "LEAD 5 Morze",
+    "compiled": true,
+    "bytes": 570,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR34",
+    "name": "LEAD 6 PULSE LR",
+    "compiled": true,
+    "bytes": 592,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR29",
+    "name": "LEAD 7 KLYA",
+    "compiled": true,
+    "bytes": 565,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR26",
+    "name": "LEAD 8 KLYA Attack",
+    "compiled": true,
+    "bytes": 556,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR33",
+    "name": "LEAD 9 KLYA tremolo",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR45",
+    "name": "ARP 1",
+    "compiled": true,
+    "bytes": 837,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR39",
+    "name": "ARP 2",
+    "compiled": true,
+    "bytes": 845,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR40",
+    "name": "ARP 3",
+    "compiled": true,
+    "bytes": 845,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR44",
+    "name": "ARP 4 konami",
+    "compiled": true,
+    "bytes": 877,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR46",
+    "name": "ARP 5 legato",
+    "compiled": true,
+    "bytes": 876,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR36",
+    "name": "ARP 6 legato attack",
+    "compiled": true,
+    "bytes": 549,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR37",
+    "name": "ARP 7 Downfall",
+    "compiled": true,
+    "bytes": 610,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR48",
+    "name": "ARP 8 Shining major",
+    "compiled": true,
+    "bytes": 593,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR42",
+    "name": "ARP 9 Shining minor",
+    "compiled": true,
+    "bytes": 593,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR41",
+    "name": "ARP 10 wide minor",
+    "compiled": true,
+    "bytes": 595,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR43",
+    "name": "ARP 11 Wide major",
+    "compiled": true,
+    "bytes": 595,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR38",
+    "name": "ARP 13 CHRD minor",
+    "compiled": true,
+    "bytes": 554,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR47",
+    "name": "ARP 14 CHRD major",
+    "compiled": true,
+    "bytes": 554,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR01",
+    "name": "CHAIN melody + chord",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [
+      "INSTR 00",
+      "PHRASE 07"
+    ],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR59",
+    "name": "CHRD 1 minor",
+    "compiled": true,
+    "bytes": 563,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR60",
+    "name": "CHRD 2 major",
+    "compiled": true,
+    "bytes": 563,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR61",
+    "name": "CHRD 3 maj9",
+    "compiled": true,
+    "bytes": 563,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR02",
+    "name": "CHRD CMD 1",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [
+      "INSTR 0C"
+    ],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR00",
+    "name": "CHRD CMD 2",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [
+      "INSTR 0D"
+    ],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR03",
+    "name": "PHRASE melody + chord",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [
+      "INSTR 00",
+      "INSTR 01",
+      "INSTR 04"
+    ],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR30",
+    "name": "PLUCK 1 LR",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR24",
+    "name": "BASS 1 Base",
+    "compiled": true,
+    "bytes": 1747,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR23",
+    "name": "BASS 2",
+    "compiled": true,
+    "bytes": 1740,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR25",
+    "name": "BASS 3 vibro",
+    "compiled": true,
+    "bytes": 1747,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR55",
+    "name": "KIRPI4I 1 on Gameboy",
+    "compiled": true,
+    "bytes": 549,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR58",
+    "name": "KIRPI4I 2 delay",
+    "compiled": true,
+    "bytes": 549,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR56",
+    "name": "KIRPI4I 3",
+    "compiled": true,
+    "bytes": 544,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR57",
+    "name": "NA GAMEBOY?",
+    "compiled": false,
+    "bytes": 0,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR50",
+    "name": "SWEEP BT",
+    "compiled": true,
+    "bytes": 574,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR51",
+    "name": "SWEEP dop",
+    "compiled": true,
+    "bytes": 539,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR49",
+    "name": "SWEEP glitch",
+    "compiled": true,
+    "bytes": 554,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR53",
+    "name": "SWEEP long",
+    "compiled": true,
+    "bytes": 538,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR54",
+    "name": "SWEEP SHINE",
+    "compiled": true,
+    "bytes": 591,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR52",
+    "name": "SWEEP swim",
+    "compiled": true,
+    "bytes": 561,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR13",
+    "name": "CLAP 1",
+    "compiled": true,
+    "bytes": 530,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR22",
+    "name": "CLAP DoubleDragon",
+    "compiled": true,
+    "bytes": 559,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR12",
+    "name": "CLAP LIGHT",
+    "compiled": true,
+    "bytes": 563,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR17",
+    "name": "CLAP PERC",
+    "compiled": true,
+    "bytes": 531,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR16",
+    "name": "CLAP Sweep 1",
+    "compiled": true,
+    "bytes": 559,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR05",
+    "name": "CLAP Sweep 2",
+    "compiled": true,
+    "bytes": 548,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR14",
+    "name": "CLAP ZHIR",
+    "compiled": true,
+    "bytes": 562,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR10",
+    "name": "HAT 1",
+    "compiled": true,
+    "bytes": 528,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR20",
+    "name": "HAT 2",
+    "compiled": true,
+    "bytes": 528,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR21",
+    "name": "IMPACT 1",
+    "compiled": true,
+    "bytes": 565,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR15",
+    "name": "KICK 1 Base",
+    "compiled": true,
+    "bytes": 537,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR08",
+    "name": "KICK 2 Base",
+    "compiled": true,
+    "bytes": 531,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR06",
+    "name": "KICK 2 dark",
+    "compiled": true,
+    "bytes": 530,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR04",
+    "name": "KICK 3 + Sweep",
+    "compiled": true,
+    "bytes": 537,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR09",
+    "name": "KICK Punch",
+    "compiled": true,
+    "bytes": 532,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR07",
+    "name": "KICK wav HARDSTYLE",
+    "compiled": true,
+    "bytes": 593,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR11",
+    "name": "PERC 1",
+    "compiled": true,
+    "bytes": 541,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR18",
+    "name": "PERC LOW",
+    "compiled": true,
+    "bytes": 530,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  },
+  {
+    "id": "USR19",
+    "name": "SNARE DoubleDragon",
+    "compiled": true,
+    "bytes": 552,
+    "missing": [],
+    "audio": "native_partial_reference_unverified"
+  }
+]
