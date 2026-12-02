@@ -22,13 +22,13 @@
     "identity": "FM-1_731000100",
     "lcd_panel_sequence_bytes": 84,
     "sections": {
-      ".text": 318516,
+      ".text": 318656,
       ".ram_text": 3160,
       ".data": 92
     },
-    "image_bytes": 321768,
+    "image_bytes": 321908,
     "image_limit": 409532,
-    "flash_spare_bytes": 87764,
+    "flash_spare_bytes": 87624,
     "sram_static_bytes": 249808,
     "sram_spare_bytes": 225328,
     "sram_required_spare": 8192,
@@ -39,7 +39,7 @@
     "preset_arenas_bytes": 262144,
     "data_start": 430080,
     "data_end": 909312,
-    "image_sha256": "39915cd0b1002802f45b2877691b1f36be7d67f8fcb9a1ffef9db1cc097a6e36",
+    "image_sha256": "dac326811e141d5bfa81c1c428c20051d12020d7de1a74fa630d7b57c1f41b17",
     "loader_bytes": 9388,
     "entry_checked": true,
     "ram_driver_has_no_calls": true,
@@ -58,8 +58,8 @@
     "hardware_model": "FM-1",
     "usb_product": "CHIPTRACK",
     "bytes": 439136,
-    "sha256": "b6c582dcee21ce2e01f70393e0fa5670fc8d37c6f110b0ce80345df342d93a7d",
-    "image_sha256": "39915cd0b1002802f45b2877691b1f36be7d67f8fcb9a1ffef9db1cc097a6e36",
+    "sha256": "798b08661c4d1039ffe972b7ffcdb444aa5398d71dee35f0e266a39431ee2bf9",
+    "image_sha256": "dac326811e141d5bfa81c1c428c20051d12020d7de1a74fa630d7b57c1f41b17",
     "sdk_sha256": {
       "uboot.boot": "4e3b4c220dc96641cb5a723f41e68ce41d5261ae9434bb33fbd7f2c59976ded4",
       "cfg_tool.bin": "276579954f076886a6a7694f65dc71c034a63a2c204b76749065c0ac7b010d1b",
@@ -81,7 +81,7 @@
       "First hardware boot, DSP load and stack tests are pending"
     ]
   },
-  "physical_1_0_tested": false,
+  "physical_1_0_tested": true,
   "browser_ui_checked": [
     "start",
     "HOME",
@@ -97,5 +97,30 @@
       "pages": 14,
       "sha256": "98c4cab0a12873f3f29d8b01d3d478d9d2200008dc84165616f05a21b0c9af6b"
     }
+  },
+  "update": "grid-entry-2026-12-02",
+  "grid_entry": {
+    "test": "tests/chip/test_grid_entry.c",
+    "address_sanitizer": true,
+    "undefined_behavior_sanitizer": true,
+    "phrase_knobs": [
+      1,
+      2,
+      3
+    ],
+    "song": true,
+    "chain": true,
+    "glo_unchanged": true,
+    "commands_unchanged": true,
+    "static_ram_growth_bytes": 0
+  },
+  "installation": {
+    "application_readback_matches": true,
+    "bootloader_unchanged": true,
+    "project_data_unchanged": true,
+    "calibration_unchanged": true,
+    "normal_boot_verified": true,
+    "usb_midi_verified": true,
+    "physical_battery_display_checked": false
   }
 }
