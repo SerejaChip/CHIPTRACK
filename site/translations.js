@@ -304,8 +304,8 @@ export const copy = {
     "ru": "Версия и проверка"
   },
   "s89": {
-    "en": "CHIPTRACK 1.0 adds a compact battery indicator. The USB MIDI controller, sound engine and project format are unchanged from r49. Automated build and rendering checks have passed; the new battery display still needs checking on a physical FM-1.",
-    "ru": "CHIPTRACK 1.0 добавляет компактный индикатор батареи. USB MIDI, звуковой движок и формат проектов сохранены от r49. Автоматические проверки сборки и отрисовки пройдены; новый индикатор ещё нужно проверить на физическом FM-1."
+    "en": "CHIPTRACK 1.0 includes a compact battery indicator and remembers the last note or reference when turning a knob in an empty grid cell. This package was installed, read back and checked over USB MIDI on an FM-1. Project data was preserved. Visual battery accuracy still needs checking on the device.",
+    "ru": "CHIPTRACK 1.0 включает компактный индикатор батареи и подставляет последнюю ноту или номер при повороте ручки в пустой ячейке. Эта сборка установлена на FM-1, проверена чтением памяти и по USB MIDI. Проекты сохранены. Точность индикатора ещё нужно проверить на устройстве."
   },
   "s90": {
     "en": "The package contains its own matching RAM updater. It does not include a project-data reset. A different firmware's update loader is refused.",

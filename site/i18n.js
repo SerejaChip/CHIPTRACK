@@ -1,4 +1,4 @@
-import {copy, messages} from './translations.js?v=20261202v1';
+import {copy, messages} from './translations.js?v=20261202grid1';
 
 const preferenceKey = 'chiptrack-site-language';
 let savedLanguage;

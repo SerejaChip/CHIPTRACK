@@ -1,4 +1,4 @@
-import {getLanguage,t,setMessage} from './i18n.js';
+import {getLanguage,t,setMessage} from './i18n.js?v=20261202grid1';
 const track=document.querySelector('#guide-pages');
 const picker=document.querySelector('#guide-chapter');
 const previous=document.querySelector('#guide-prev'),next=document.querySelector('#guide-next');
