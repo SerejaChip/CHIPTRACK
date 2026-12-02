@@ -16,8 +16,12 @@ an unsegmented fill beside SONG, CHAIN, PHRASE, all ARP tabs and SCALE LEAD
 hysteresis. Charge is approximate; this is not a percentage or charging sensor.
 The browser hides the icon when no physical battery measurement is available.
 
-The sound engine, presets, fonts and their scaling, storage format, USB MIDI
-mapping and controls are unchanged. Existing project storage is preserved by
+On an empty PHRASE note cell, the first turn of K1, K2 or K3 inserts the last
+entered note. In SONG and CHAIN, the first turn of K3 inserts the last selected
+chain or phrase number. Further turns adjust that value with the usual controls.
+
+The sound engine, presets, fonts and their scaling, storage format and USB MIDI
+mapping are unchanged. Existing project storage is preserved by
 the updater; this package does not initialize or erase saved projects.
 
 ## Play and install
@@ -70,9 +74,11 @@ the icon are unchanged. Sanitizer checks cover public fonts, row highlights,
 kit playback and saves. MIDI tests cover native controller queues, reconnection,
 all controls, generic controllers and the actual production WebAssembly engine.
 
-This new 1.0 package has **not yet been installed or visually checked on a
-physical FM-1**. r49 was installed and read back previously. Automated checks
-are not a substitute for checking battery behavior on the device.
+This exact 1.0 package was installed on an FM-1 and verified by full flash
+readback. Project data, bootloader and calibration were preserved; normal boot
+and USB MIDI replies were checked. Visual battery accuracy still requires
+on-device testing. Grid-entry regression tests cover K1/K2/K3, both directions,
+SONG/CHAIN references, GLO and command entry with address/undefined sanitizers.
 
 See `RELEASE-NOTES.md`, `qa/release-1.0.json`, `ports/fm1-base/USB-MIDI.md`,
 `SOURCE-NOTICES.txt` and the retained component licenses.
