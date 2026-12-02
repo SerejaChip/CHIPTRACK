@@ -8,5 +8,6 @@
   "cheat": "https://sereja-petrov.ru/chiptrack/?view=hub#guide",
   "image": "site/screen.png",
   "color": "#F5A000",
+  "verify": "hub-c41a5325",
   "sounds": "licensed: 808 by Michael Fischer / Technopolis via TidalCycles (CC0 1.0); 909 analog hits by Janne G:son Berg / altemark, processed by Hiroshi Okamura / 5&UP (CC BY 4.0); original synthesized hats and cymbals (CC0 1.0); original synthesis presets by Serëja."
 }
