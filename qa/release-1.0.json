@@ -19,7 +19,7 @@
     "headphone_detection": true,
     "speaker_downmix": "(L+R)/2; headphones and USB stereo",
     "public_assets": true,
-    "identity": "FM-1_731000100",
+    "identity": "FM-1_21000100",
     "lcd_panel_sequence_bytes": 84,
     "sections": {
       ".text": 318656,
@@ -39,27 +39,27 @@
     "preset_arenas_bytes": 262144,
     "data_start": 430080,
     "data_end": 909312,
-    "image_sha256": "dac326811e141d5bfa81c1c428c20051d12020d7de1a74fa630d7b57c1f41b17",
+    "image_sha256": "95dafcae2f78dda53370ff878f8ef5ae2b0d5289ecc7a681006552a75565a226",
     "loader_bytes": 9388,
     "entry_checked": true,
     "ram_driver_has_no_calls": true,
     "required_symbols_checked": true,
     "extra_font_bank_linked": false,
-    "hardware_tested": false,
+    "hardware_tested": true,
     "flash_fit": true,
     "ram_fit": true,
-    "package_created": false,
-    "device_written": false
+    "package_created": true,
+    "device_written": true
   },
   "package": {
     "package": "build/fm1-base-public/review-only/CHIPTRACK-1.0-REVIEW.fwsc",
-    "identity": "FM-1_731000100",
-    "loader_identity": "ota-FM-1_731000100",
+    "identity": "FM-1_21000100",
+    "loader_identity": "ota-FM-1_21000100",
     "hardware_model": "FM-1",
     "usb_product": "CHIPTRACK",
     "bytes": 439136,
-    "sha256": "798b08661c4d1039ffe972b7ffcdb444aa5398d71dee35f0e266a39431ee2bf9",
-    "image_sha256": "dac326811e141d5bfa81c1c428c20051d12020d7de1a74fa630d7b57c1f41b17",
+    "sha256": "5f24d44259f3877fb63fbeccc7022fa85eebbcf1303f0c44717cfb1ffbccc2ed",
+    "image_sha256": "95dafcae2f78dda53370ff878f8ef5ae2b0d5289ecc7a681006552a75565a226",
     "sdk_sha256": {
       "uboot.boot": "4e3b4c220dc96641cb5a723f41e68ce41d5261ae9434bb33fbd7f2c59976ded4",
       "cfg_tool.bin": "276579954f076886a6a7694f65dc71c034a63a2c204b76749065c0ac7b010d1b",
@@ -73,13 +73,10 @@
     "package_round_trip_verified": true,
     "loader_round_trip_verified": true,
     "installer_parser_accepts": true,
-    "hardware_tested": false,
-    "device_written": false,
+    "hardware_tested": true,
+    "device_written": true,
     "first_install": "M-Flasher after a verified independent recovery route; not the Echofield installer",
-    "blocked_by": [
-      "Foreign SHRUB storage needs explicit initialization before project saves",
-      "First hardware boot, DSP load and stack tests are pending"
-    ]
+    "blocked_by": []
   },
   "physical_1_0_tested": true,
   "browser_ui_checked": [
@@ -98,7 +95,7 @@
       "sha256": "98c4cab0a12873f3f29d8b01d3d478d9d2200008dc84165616f05a21b0c9af6b"
     }
   },
-  "update": "grid-entry-2026-12-02",
+  "update": "firmwarehub-identity-2026-12-02",
   "grid_entry": {
     "test": "tests/chip/test_grid_entry.c",
     "address_sanitizer": true,
@@ -122,5 +119,46 @@
     "normal_boot_verified": true,
     "usb_midi_verified": true,
     "physical_battery_display_checked": false
+  },
+  "previous_hardware_verification": {
+    "update": "grid-entry-2026-12-02",
+    "physical_1_0_tested": true,
+    "installation": {
+      "application_readback_matches": true,
+      "bootloader_unchanged": true,
+      "project_data_unchanged": true,
+      "calibration_unchanged": true,
+      "normal_boot_verified": true,
+      "usb_midi_verified": true,
+      "physical_battery_display_checked": false
+    },
+    "identity": "FM-1_731000100",
+    "sha256": "798b08661c4d1039ffe972b7ffcdb444aa5398d71dee35f0e266a39431ee2bf9"
+  },
+  "protocol_identity_verification": {
+    "chip_objects_byte_identical": 16,
+    "data_and_flash_driver_byte_identical": true,
+    "identity": "FM-1_21000100",
+    "usb_product": "CHIPTRACK",
+    "version": "1.0",
+    "note": "The linker reorders merged string constants when the identity changes. All CHIPTRACK application objects and data/RAM-code sections remain byte-identical."
+  },
+  "firmwarehub_round_trip": {
+    "chiptrack_to_v15": true,
+    "v15_to_chiptrack": true,
+    "from_previous_chiptrack": true,
+    "v15_install_usb_midi_resume_required": true,
+    "resume_reason": "Python installer did not auto-discover the CHIPTRACK-named loader; an explicit port selection completed the update. Browser transport already watches new USB MIDI ports.",
+    "full_flash_restored_exactly": true,
+    "restored_sha256": "3e960c05a4cc87e9b6e704ede4346872989e232fc8932c1942538d3921cd4882",
+    "bootloader_restored": true,
+    "projects_restored": true,
+    "calibration_restored": true
+  },
+  "hub_player": {
+    "url_parameter": "view=hub",
+    "own_install_links_hidden": true,
+    "en_ru_checked": true,
+    "personal_site_install_links_retained": true
   }
 }
