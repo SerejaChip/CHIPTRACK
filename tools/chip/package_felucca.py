@@ -110,7 +110,7 @@ def main():
     parser.add_argument('--public', action='store_true')
     args = parser.parse_args()
     if args.public:
-        PRODUCT='FM-1_731000100';LOADER_PRODUCT='ota-'+PRODUCT
+        PRODUCT='FM-1_21000100';LOADER_PRODUCT='ota-'+PRODUCT
     out = ROOT / ('build/fm1-base-public' if args.public else 'build/fm1-base')
     report = json.loads((out/'report.json').read_text())
     app = (out/'CHIPTRACK.app.bin').read_bytes()

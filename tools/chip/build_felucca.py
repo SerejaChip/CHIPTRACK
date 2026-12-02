@@ -31,7 +31,7 @@ def main():
             '-DFELUCCA_ID="FM-1_731000045"','-DFELUCCA_USB_PRODUCT="CHIPTRACK"',
             '-Wno-unused-function','-Wno-incompatible-library-redeclaration']
     if a.public:
-        common=[x.replace('731000045','731000100') for x in common]+['-DCT_PUBLIC_ASSETS=1','-DCT_USB_CONTROLLER=1']
+        common=[x.replace('731000045','21000100') for x in common]+['-DCT_PUBLIC_ASSETS=1','-DCT_USB_CONTROLLER=1']
     core_inc=[port/'compat',ROOT/'app/chip',base/'include']
     base_inc=[base/'bsp/chip',base/'bsp/boards/fm1',base/'device',base/'include',base/'lib',port,gen,port/'compat',ROOT/'app/chip']
     def inc(paths):return [x for path in paths for x in ['-I',str(path)]]
@@ -81,7 +81,7 @@ def main():
     capacity=0x63fbc;spare=syms['_sram_end']-syms['_pool_end']
     report={'target':'pi32v2/ac791n','compiler':run([tc/'bin/clang','--version']).splitlines()[0],
         'bluetooth':False,'wifi':False,'headphone_detection':True,'speaker_downmix':'(L+R)/2; headphones and USB stereo',
-              'public_assets':a.public,'identity':'FM-1_731000100' if a.public else 'FM-1_731000045',
+              'public_assets':a.public,'identity':'FM-1_21000100' if a.public else 'FM-1_731000045',
               'lcd_panel_sequence_bytes':lcd_size,'sections':sections,'image_bytes':len(image),'image_limit':capacity,
         'flash_spare_bytes':capacity-len(image),'sram_static_bytes':syms['_pool_end']-syms['_sram_start'],
         'sram_spare_bytes':spare,'sram_required_spare':8192,'project_blocks':191,'block_bytes':512,
