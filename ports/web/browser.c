@@ -10,6 +10,7 @@ static int32_t q23[128*2];
 static float audio[128*2];
 static uint64_t samples;
 static uint32_t revision,frame_revision;
+static unsigned output_gain;
 void chip_test_view(CtView *v);
 uint32_t fm1_millis(void){return (uint32_t)(samples*1000/44100);}
 void fm1_control_request(void){}
@@ -39,7 +40,12 @@ int fm1_flash_write(uint32_t at,const void *p,size_t n){
  memcpy(flash+at,p,n);++revision;return 0;
 }
 int fm1_flash_erase(uint32_t at){if(at%4096||at>=sizeof flash)return -1;memset(flash+at,255,4096);++revision;return 0;}
-void web_init(unsigned keep){if(!keep)memset(flash,255,sizeof flash);samples=0;revision=frame_revision=0;chip_transfer_reset();chip_panel_init();}
+void web_init(unsigned keep){
+ if(!keep)memset(flash,255,sizeof flash);samples=0;revision=frame_revision=0;output_gain=0;
+ chip_transfer_reset();chip_panel_init();
+ /* Establish the initial panel snapshot before accepting a pre-start mute. */
+ chip_panel_control();chip_audio(q23,0);
+}
 void web_control(unsigned kind,unsigned index,int value){
  if(kind==0&&index<14){if(value)controls.buttons|=1U<<index;else controls.buttons&=~(1U<<index);}
  if(kind==1&&index<27){if(value)controls.keys|=1U<<index;else controls.keys&=~(1U<<index);}
@@ -61,7 +67,12 @@ void web_midi(unsigned status,unsigned a,unsigned b){
 void web_midi_disconnect(void){chip_midi_disconnect(FM1_MIDI_USB);}
 float *web_render(void){
  chip_panel_control();chip_audio(q23,128);samples+=128;
- for(unsigned i=0;i<256;++i)audio[i]=(float)q23[i]/8388608.0f;
+ /* The shared DSP returns pre-MASTER audio. Match the FM-1 adapter's
+  * output level and eight-step smoothing per block before conversion. */
+ unsigned target=chip_output_level();if(target>127)target=127;
+ if(output_gain<target)output_gain+=target-output_gain>8?8:target-output_gain;
+ else if(output_gain>target)output_gain-=output_gain-target>8?8:output_gain-target;
+ for(unsigned i=0;i<256;++i)audio[i]=(float)(((int64_t)q23[i]*output_gain)>>7)/8388608.0f;
  /* Finish the snapshot bands without advancing the audio clock. */
  for(unsigned i=0;i<15;++i)chip_panel_control();
  return audio;
